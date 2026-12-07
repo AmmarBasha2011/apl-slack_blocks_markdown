@@ -1,0 +1,20 @@
+{
+  "name": "slack_blocks_markdown",
+  "package": "slack-blocks-markdown",
+  "version": "1.0.0",
+  "title": "مكتبة slack_blocks_markdown — مكتبة slack_blocks_markdown للغة APL للغة APL",
+  "description": "مكتبة slack_blocks_markdown للغة APL. كلمات عربية للغة APL تلف حزمة slack_blocks_markdown.",
+  "entry": "slack_blocks_markdown_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "slack-blocks-markdown"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "slack_blocks_markdown"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-slack_blocks_markdown"
+}
