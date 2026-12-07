@@ -2,7 +2,7 @@
   "name": "slack_blocks_markdown",
   "package": "slack-blocks-markdown",
   "version": "1.0.0",
-  "title": "مكتبة slack_blocks_markdown — مكتبة slack_blocks_markdown للغة APL للغة APL",
+  "title": "مكتبة slack_blocks_markdown للغة APL",
   "description": "مكتبة slack_blocks_markdown للغة APL. كلمات عربية للغة APL تلف حزمة slack_blocks_markdown.",
   "entry": "slack_blocks_markdown_funcs.py",
   "license": "PSF-2.0",
