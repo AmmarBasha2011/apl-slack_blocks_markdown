@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة slack_blocks_markdown للغة APL
 
 مكتبة slack_blocks_markdown للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `slack_blocks_markdown`.
